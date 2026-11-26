@@ -2,7 +2,20 @@
   "schemaVersion": 1,
   "storeName": "BielMods Store",
   "online": true,
-  "mods": [],
+  "mods": [
+    {
+      "id": "reactor",
+      "name": "Reactor",
+      "version": "2.5.1",
+      "author": "NuclearPowered",
+      "description": "Framework de modding para Among Us. Licença LGPL-3.0. Compatibilidade Android ainda não validada. Fonte: https://github.com/NuclearPowered/Reactor/tree/2.5.1",
+      "category": "Framework",
+      "published": true,
+      "coverUrl": "https://raw.githubusercontent.com/Bielmodzss/BielMods-Store/main/reactor.png",
+      "downloadUrl": "https://raw.githubusercontent.com/Bielmodzss/BielMods-Store/main/Reactor.dll",
+      "sha256": "403f6c506e7ad0872b3b6833731066272553f20eb037d7db8962a406a5271e5e"
+    }
+  ],
   "maps": [],
   "apps": []
 }
