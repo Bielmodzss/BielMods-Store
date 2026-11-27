@@ -1,3 +1,4 @@
+
 {
   "schemaVersion": 1,
   "storeName": "BielMods Store",
@@ -14,6 +15,18 @@
       "coverUrl": "https://raw.githubusercontent.com/Bielmodzss/BielMods-Store/main/reactor.png",
       "downloadUrl": "https://raw.githubusercontent.com/Bielmodzss/BielMods-Store/main/Reactor.dll",
       "sha256": "403f6c506e7ad0872b3b6833731066272553f20eb037d7db8962a406a5271e5e"
+    },
+    {
+      "id": "bielmods-diagnostic",
+      "name": "BielMods Diagnostic",
+      "version": "1.0.0",
+      "author": "Bielmodzss",
+      "description": "Plugin oficial de diagnóstico do BielMods Launcher. Verifica a execução de DLLs no Among Us Mobile. Não depende do Reactor. Versão experimental.",
+      "category": "Ferramentas",
+      "published": true,
+      "coverUrl": "https://raw.githubusercontent.com/Bielmodzss/BielMods-Store/main/diagnostic.png",
+      "downloadUrl": "https://raw.githubusercontent.com/Bielmodzss/BielMods-Store/main/BielModsDiagnostic.dll",
+      "sha256": "c650f369b9d1185143e30d171576017f4c2d63fc130fd8a81e574609442999c7"
     }
   ],
   "maps": [],
